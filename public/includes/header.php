@@ -25,9 +25,10 @@
     <h1>Корпоротивный сайт</h1>
     <nav>
         <a href="index.php?page=home">Главная страница</a>
-        <a href="index.php?page=products">Каталог продукции</a>
+        <a href="index.php?page=catalog">Каталог продукции</a>
         <a href="index.php?page=about">О компании</a>
         <a href="index.php?page=reviews">Отзывы клиентов</a>  <!-- НОВАЯ ССЫЛКА -->
+        <a href="index.php?page=students">Студенты</a>
     </nav>
 </header>
 <main>
